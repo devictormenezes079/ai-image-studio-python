@@ -1,0 +1,17 @@
+# Variáveis de ambiente (Segurança)
+.env
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Arquivos temporários do Python e VS Code
+__pycache__/
+*.pyc
+.vscode/
+
+# Imagens de teste geradas localmente
+*.jpg
+*.png
+tempCodeRunnerFile.py
